@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enchanting Expressions Contact</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="assets/enchantingexpressions_favicon.ico" type="image/x-icon">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bonheur+Royale&family=Tangerine:wght@400;700&display=swap"
+        rel="stylesheet">
+
+
+</head>
+
+<body>
+    <header>
+        <img id="logo" src="assets/EnchantingExpressionsLogo.Jpeg" alt="Enchanting Expressions Logo">
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="designs.html">Design</a>
+            <a href="faq.html">FAQ</a>
+            <a href="contact.html">Contact</a>
+            <a href="about.html">About</a>
+        </nav>
+    </header>
+
+
+
+    <section class="content-section">
+        <h1 class="welcome-heading">Contact Me</h1>
+        <p>Fill out the form below to contact me!</p>
+
+        <form action="#" method="get">
+
+
+            <fieldset>
+                <legend>Your Contact Information</legend>
+
+                <div class="row">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" placeholder="John Doe" class="standad-input" required>
+                </div>
+                <div class="row">
+                    <label for="email">Email</label>
+                    <input type="text" id="email" name="email" placeholder="johndoe@email.com" class="standard-input"
+                        required>
+
+                </div>
+
+                <div class="row">
+                    <label for="phone">Phone</label>
+                    <input type="number" id="phone" name="phone" placeholder="417-222-4444" class="standard-input"
+                        required>
+                </div>
+                <!-- <div class="row">
+                    <label for="age">Age</label>
+                    <input type="number" id="age" name="age" placeholder="years" class="standard-input" required min="5"
+                        max="99"> -->
+
+                </div>
+
+            </fieldset>
+
+            <fieldset>
+                <legend>Event Information</legend>
+
+                <div class="row">
+                    <label for="event-name">Event Name</label>
+                    <input type="text" id="event-name" name="event-name" placeholder="Exeter Corn Maze"
+                        class="standad-input" required>
+                </div>
+                <div class="row">
+                    <label for="event-type">Event Type</label>
+                    <select id="event-type" name="event-type" placeholder="Corn Maze" class="standard-input" required>
+                        <option value="Corn">Birthday Party</option>
+                        <option value="Festival">Festival</option>
+                        <option value="Fundraiser">Fundraiser</option>
+
+                        <option value="Party">Other Events</option>
+
+                    </select>
+                    <div class="row">
+                        <label for="event-type-other">If Other, please specify:</label>
+                        <input type="text" id="event-type-other" name="event-type-other"
+                            placeholder="Please specify the event type" class="standard-input">
+                    </div>
+                </div>
+
+                <div class="row">
+                    <label for="event-date">Event Date</label>
+                    <input type="date" id="event-date" name="event-date" placeholder="" class="standard-input required"
+                        required>
+                </div>
+                <div class="row">
+                    <label for="event-length">Estimated Event Runtime</label>
+                    <input type="number" id="event-length" name="event-length" placeholder="2" class="standard-input"
+                        required min="2" max="12">hrs (Minimumof 2 hours Bookings)
+                </div>
+                <div class="row">
+                    <label for="comments">Other Comments</label>
+                    <input type="text" id="comments" name="comments" placeholder="Comments" class="standard-input">
+                </div>
+
+            </fieldset>
+
+        </form>
+    </section>
+
+    <footer>
+        <div>
+            <div class="contact-heading">Contact Info</div>
+            <div class="contact-info">
+                <ul style="list-style-type: none; margin: 0; padding: 0;">
+                    <li>Email: enchantingexpressionspainting@gmail.com</li>
+                    <li>Instagram: Enchantingexpressionsbymack</li>
+                    <li>Facebook: Enchanting Expressions Face Painting</li>
+                </ul>
+            </div>
+        </div>
+        <p>&copy; 2027 Enchanting Expressions. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>

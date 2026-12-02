@@ -1,0 +1,150 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Bonheur Royale";
+    /* font-family: "Tangerine", cursive; */
+    font-weight: normal;
+    font-style: normal;
+    min-width: 320px;
+}
+
+.bonheur-royale-regular {
+    font-family: "Bonheur Royale", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.tangerine-regular {
+    font-family: "Tangerine", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.tangerine-bold {
+    font-family: "Tangerine", cursive;
+    font-weight: 700;
+    font-style: normal;
+}
+
+#logo {
+    background-color: rgb(179, 179, 83);
+    padding: 5px 0px 5px 0px;
+    margin: auto;
+    display: block;
+    width: 150px;
+    height: 150px;
+    border-radius: 30%;
+    object-fit: cover;
+}
+
+
+nav {
+    background-color: #f2f2f2;
+    padding: 10px;
+    text-align: center;
+    font-weight: 800;
+    max-width: 100%;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.welcome-heading {
+    text-align: center;
+    font-size: 32px;
+    margin-top: 20px;
+}
+
+#welcome-text {
+    text-align: center;
+    font-size: 18px;
+    margin-top: 10px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.contact-heading {
+    padding-bottom: 5px;
+    font-size: 13px;
+    /* margin-top: 20px; */
+}
+.contact-info {
+    font-size: 12px;
+    /* line-height: 1.5; */
+}
+
+.margin-top {
+    margin-top: auto;
+}
+
+footer{
+    background-color: #f2f2f2;
+    padding: 10px;
+    text-align: center;
+}
+
+.content-section{
+    background-color: cyan;
+   
+    padding: 20px;
+}
+
+.row{
+    display: block;
+    margin-bottom: 10px
+}
+
+/* Phones */
+@media (max-width: 600px) {
+
+    #welcome-heading {
+        font-size: 20px;
+    }
+
+    #welcome-text {
+        font-size: 14px;
+        max-width: 80%;
+    }
+}
+
+/* Tablets */
+@media (min-width: 601px) and (max-width: 768px) {
+    .content-section {
+        background-color: lightgreen;
+    }
+
+    #welcome-heading {
+        font-size: 24px;
+    }
+
+    #welcome-text {
+        font-size: 16px;
+        max-width: 80%;
+    }
+
+    nav {
+        font-size: 18px;
+    }
+    
+}
+
+/* Websites */
+@media (min-width: 769px) {
+    .content-section {
+        background-color: lightblue;
+    }
+
+    #welcome-heading {
+        font-size: 32px;
+    }
+
+    #welcome-text {
+        font-size: 16px;
+        max-width: 90%;
+    }
+
+    nav {
+        font-size: 20px;
+    }
+}
