@@ -66,9 +66,10 @@ nav {
 
 .contact-heading {
     padding-bottom: 5px;
-    font-size: 13px;
+    font-size: 18px;
     /* margin-top: 20px; */
 }
+
 .contact-info {
     font-size: 12px;
     /* line-height: 1.5; */
@@ -78,22 +79,145 @@ nav {
     margin-top: auto;
 }
 
-footer{
+footer {
     background-color: #f2f2f2;
     padding: 10px;
     text-align: center;
+    font-size: 16px;
 }
 
-.content-section{
-    background-color: cyan;
-   
-    padding: 20px;
+.footer-list {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    font-size: 20px;
 }
 
-.row{
+.content-section {
+    background: linear-gradient(135deg, #c59dc9 0%, #ac8cb3 50%, #7e6583 100%);
+    padding: 17px;
+    margin: 10px 20px;
+    border-radius: 10px;
+}
+
+.design-container {
+    display: inline-grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 10px;
+    /* margin: 10px; */
+    width: 100%;
+}
+
+.design-card {
+
+    padding-bottom: 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #cebcd0 0%, #ac8cb3 50%, #7e6583 100%);
+    /* background-color: rgb(255, 255, 255); */
+    /* width: 80%; */
+}
+
+body,
+nav,
+footer {
+    background: linear-gradient(135deg, #cebcd0 0%, #ac8cb3 50%, #7e6583 100%);
+    background-color: black;
+    color: white;
+}
+
+
+
+.design-card img {
+    /* width: up to 80%; */
+    height: 160px;
+    border-radius: 10px;
+}
+
+.home-images {
+    height: 160px;
+    /* border-radius: 10px; */
+    margin: 10px;
+}
+
+.img-headings {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.row {
     display: block;
     margin-bottom: 10px
 }
+
+details {
+    margin-left: 35px;
+    /* max-width: 720px; */
+
+}
+
+#comments {
+    width: 100%;
+    height: 100px;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+#event-type-other {
+    width: 60%;
+}
+
+.submit-button {
+    margin: 10px 0px;
+    background-color: rgb(240, 209, 240);
+    /* color: white; */
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+nav a:hover{
+    color: #df30ef;
+    
+}
+
+#logo:hover{
+    background-color: rgb(228, 228, 177);
+    padding: 5px 17px;
+    margin: auto;
+    display: block;
+    width: 150px;
+    height: 150px;
+    border-radius: 30%;
+    object-fit: cover;
+}
+
+#submit-button:hover{
+        background-color: rgb(182, 182, 37);
+}
+
+/* fieldset {
+     display: grid;
+    grid-template-columns: 1fr 3fr 1fr;
+
+    gap: 20px;
+    align-items: center; 
+} */
+
+.about-container {
+    display: flex;
+
+}
+
+.about-container img {
+    display:block;
+    margin: auto;
+    width: 50%;
+    height: auto;
+
+}
+
 
 /* Phones */
 @media (max-width: 600px) {
@@ -110,9 +234,7 @@ footer{
 
 /* Tablets */
 @media (min-width: 601px) and (max-width: 768px) {
-    .content-section {
-        background-color: lightgreen;
-    }
+
 
     #welcome-heading {
         font-size: 24px;
@@ -126,14 +248,12 @@ footer{
     nav {
         font-size: 18px;
     }
-    
+
 }
 
 /* Websites */
 @media (min-width: 769px) {
-    .content-section {
-        background-color: lightblue;
-    }
+
 
     #welcome-heading {
         font-size: 32px;
@@ -146,5 +266,25 @@ footer{
 
     nav {
         font-size: 20px;
+    }
+}
+
+/* Trying to implement a dark mode with a different theme */
+@media (prefers-color-scheme: dark) {
+
+
+    body,
+    section,
+    nav,
+    footer {
+        background: linear-gradient(135deg, #000000 0%, #2a0845 100%);
+
+        background-color: black;
+        color: white;
+    }
+
+    fieldset {
+        background-color: rgb(40, 2, 40);
+        color: white;
     }
 }

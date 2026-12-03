@@ -7,7 +7,7 @@
     <title>Enchanting Expressions Design</title>
 
     <link rel="stylesheet" href="style.css">
-    <link rel="icon" href="assets\enchantingexpressions_favicon.ico" type="image/x-icon">
+    <link rel="icon" href="assets/enchantingexpressions_favicon.ico" type="image/x-icon">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,8 +19,9 @@
 
 <body>
     <header>
-        <img id="logo" src="assets/EnchantingExpressionsLogo.Jpeg" alt="Enchanting Expressions Logo">
-
+        <a href="index.html">
+            <img id="logo" src="assets/EnchantingExpressionsLogo.Jpeg" alt="Enchanting Expressions Logo">
+        </a>
         <nav>
             <a href="index.html">Home</a>
             <a href="designs.html">Design</a>
@@ -33,19 +34,53 @@
 
 
     <section class="content-section">
-        <h1 class="welcome-heading">Designs</h1>
+        <h1 class="welcome-heading">Face Painting Designs</h1>
 
-        <img src="assets\img1.Jpeg" alt="Designs" style="width: 100%; max-width: 600px; height: auto;">
-        <img src="assets\img2.Jpeg" alt="Designs" style="width: 100%; max-width: 600px; height: auto;">
-        <img src="assets\img3.Jpeg" alt="Designs" style="width: 100%; max-width: 600px; height: auto;">
+        <div class="designs-container">
+            <div class="design-card">
+                <p class="img-headings">Custom Designs</p>
+                <img src="assets/customdesign/IMG_0704.jpg" alt="">
+                <img src="assets/customdesign/IMG_7967.jpg" alt="">
+                <img src="assets/customdesign/IMG_8863.jpg" alt="">
+            </div>
+            <div class="design-card">
+                <p class="img-headings">Halloween</p>
+                <img src="assets/hallloween/IMG_0544.jpg" alt="">
+                <img src="assets/hallloween/IMG_7554.jpg" alt="">
+                <img src="assets/hallloween/IMG_8965.jpg" alt="">
+            </div>
+            <div class="design-card">
+                <p class="img-headings">Images</p>
+                <img src="assets/imgg/IMG_0680.jpg" alt="">
+                <img src="assets/imgg/IMG_5838.jpg" alt="">
+                <img src="assets/imgg/IMG_8720.jpg" alt="">
+            </div>
+        </div>
 
+        <h1 class="welcome-heading" style="margin-top:50px">Other Designs</h1>
+        <div class="designs-container" style="margin-top: 20px;">
+            <div class="design-card">
+                <p class="img-headings">Glitter</p>
+                <img src="assets/GlitterResized/IMG_9078.jpg" alt="">
+                <img src="assets/GlitterResized/IMG_9148.jpg" alt="">
+            </div>
+            <div class="design-card">
+                <p class="img-headings">Body Painting</p>
+                <img src="assets/bodypaint/IMG_3834.jpg" alt="">
+                <img src="assets/bodypaint/IMG_3888.jpg" alt="">
+                <img src="assets/bodypaint/IMG_8696.jpg" alt="">
+                <img src="assets/bodypaint/IMG_8706.jpg" alt="">
+                <img src="assets/bodypaint/IMG_9160.jpg" alt="">
+            </div>
+
+        </div>
     </section>
-<!-- testing commit -->
+
     <footer>
         <div>
             <div class="contact-heading">Contact Info</div>
             <div class="contact-info">
-                <ul style="list-style-type: none; margin: 0; padding: 0;">
+                <ul class="footer-list" style="list-style-type: none; margin: 0; padding: 0;">
                     <li>Email: enchantingexpressionspainting@gmail.com</li>
                     <li>Instagram: Enchantingexpressionsbymack</li>
                     <li>Facebook: Enchanting Expressions Face Painting</li>

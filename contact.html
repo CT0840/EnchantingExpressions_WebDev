@@ -19,8 +19,9 @@
 
 <body>
     <header>
-        <img id="logo" src="assets/EnchantingExpressionsLogo.Jpeg" alt="Enchanting Expressions Logo">
-
+        <a href="index.html">
+            <img id="logo" src="assets/EnchantingExpressionsLogo.Jpeg" alt="Enchanting Expressions Logo">
+        </a>
         <nav>
             <a href="index.html">Home</a>
             <a href="designs.html">Design</a>
@@ -63,30 +64,30 @@
                     <input type="number" id="age" name="age" placeholder="years" class="standard-input" required min="5"
                         max="99"> -->
 
-                </div>
+                <!-- </div> -->
 
             </fieldset>
 
             <fieldset>
-                <legend>Event Information</legend>
+                <legend>Your Event Information</legend>
 
                 <div class="row">
                     <label for="event-name">Event Name</label>
-                    <input type="text" id="event-name" name="event-name" placeholder="Exeter Corn Maze"
+                    <input type="text" id="event-name" name="event-name" placeholder="Name of Event"
                         class="standad-input" required>
                 </div>
                 <div class="row">
                     <label for="event-type">Event Type</label>
-                    <select id="event-type" name="event-type" placeholder="Corn Maze" class="standard-input" required>
-                        <option value="Corn">Birthday Party</option>
+                    <select id="event-type" name="event-type" class="standard-input" required>
+                        <option value="" disabled selected>Select an event type</option>
+                        <option value="Birthday Party">Birthday Party</option>
                         <option value="Festival">Festival</option>
                         <option value="Fundraiser">Fundraiser</option>
-
                         <option value="Party">Other Events</option>
 
                     </select>
                     <div class="row">
-                        <label for="event-type-other">If Other, please specify:</label>
+                        <label for="event-type-other">If Other Event, please specify:</label>
                         <input type="text" id="event-type-other" name="event-type-other"
                             placeholder="Please specify the event type" class="standard-input">
                     </div>
@@ -94,8 +95,7 @@
 
                 <div class="row">
                     <label for="event-date">Event Date</label>
-                    <input type="date" id="event-date" name="event-date" placeholder="" class="standard-input required"
-                        required>
+                    <input type="date" id="event-date" name="event-date" class="standard-input required" required>
                 </div>
                 <div class="row">
                     <label for="event-length">Estimated Event Runtime</label>
@@ -103,12 +103,13 @@
                         required min="2" max="12">hrs (Minimumof 2 hours Bookings)
                 </div>
                 <div class="row">
-                    <label for="comments">Other Comments</label>
-                    <input type="text" id="comments" name="comments" placeholder="Comments" class="standard-input">
+                    <label for="comments">Comments/Requests</label>
+                    <textarea id="comments" name="comments" placeholder="Comments" class="standard-input"></textarea>
+
                 </div>
 
             </fieldset>
-
+            <input type="submit" value="Submit" class="submit-button">
         </form>
     </section>
 
@@ -116,7 +117,7 @@
         <div>
             <div class="contact-heading">Contact Info</div>
             <div class="contact-info">
-                <ul style="list-style-type: none; margin: 0; padding: 0;">
+                <ul class="footer-list" style="list-style-type: none; margin: 0; padding: 0;">
                     <li>Email: enchantingexpressionspainting@gmail.com</li>
                     <li>Instagram: Enchantingexpressionsbymack</li>
                     <li>Facebook: Enchanting Expressions Face Painting</li>
